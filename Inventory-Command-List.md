@@ -33,5 +33,5 @@
 ![](https://github.com/AdityaHarvi/Dungeon-Master/blob/main/wikiImages/inventoryImages/journal.png)
 #### `!pay <player name> <$>`
 - Pay a player a requested amount of money.
-
+- The following image shows the result when trying to pay a player more money than your character has.
 ![](https://github.com/AdityaHarvi/Dungeon-Master/blob/main/wikiImages/inventoryImages/pay.png)

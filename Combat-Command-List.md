@@ -13,7 +13,7 @@
 #### `!bleed <#>`
 - Regenerate `#` mana at the cost of `2 * #` health.
   - Example: Regenerating 5 mana will cost 10 health. So you will need at least 11 health in order to survive the bleed command.
-- If you choose to "bleed" for more mana than you need, the bot will correct your amount and deduce the proper amount of health.
+- If you choose to "bleed" for more mana than you need, the bot will correct your amount.
 #### `!use <item name>`
 - If you have the item in your inventory, your character will consume it and gain its properties.
 - Characters will not be able to go beyond your maximum amount of health / mana.

@@ -1,4 +1,23 @@
 Welcome to the Dungeon-Master wiki!
+# Classes
+- All classes start off with 5 strength and 10 armor.
+### Class Bonuses
+- 🛡️ Juggernaut
+  - +3 Armor Rating
+- ☀️ Paladin
+  - +3 Strength
+  - +1 Healing
+- ⚔️ Assassin
+  - +5 Strength
+- 🎩 Wizard
+  - +3 Spell Damage
+- ⚕️ Cleric
+  - +3 Healing
+- 🧙 Archmage
+  - +2 Strength
+  - +1 Spell Damage
+- 🎸 Bard
+  - +3 Luck
 # Types of Items
 ### Equipable Items
 - These items can be equiped by the player in either the `weapon` or `clothing` slots. Each item gives the player a different set of stat boosts (these are determined by the host who created them)

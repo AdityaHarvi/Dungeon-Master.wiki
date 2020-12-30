@@ -24,4 +24,4 @@
 - Cast a learnt spell on the target (if applicable)
   - Auto reduces the mana from your character
 - There are 3 types of spells, `Attack`, `Healing`, and `Misc`.\
-  `Misc` spells do not need the `target name` when casting a spell.
+  `Misc` spells do not need the `target name` field when casting a spell.

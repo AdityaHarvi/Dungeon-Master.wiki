@@ -1,10 +1,10 @@
-### `!help`
+#### `!help`
 - Displays a UI allowing for a quick in-game display of the commands.
-### `!item <item name>`
+#### `!item <item name>`
 - Displays information about the requested item.
 - Items can be created by the host during the game with the [!make-item <item name>]() command.
-### `!spell <spell name>`
+#### `!spell <spell name>`
 - Displays information about the requested spell.
 - Spells can be created by the host during the game with the [!make-spell <spell name>]() command.
-### `!class`
+#### `!class`
 - Creates a menu allowing people to view detailed information about the 7 different classes they can take.

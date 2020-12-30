@@ -11,6 +11,7 @@
   - The first roll uses a D20 and combines it with your player strength value.\
     This value is used to determine if you can overcome your opponents armor rating.
   - The second roll (only used if you overcome the armor rating of the enemy) uses the dice roll from your weapon. This is the damage that you deal to the enemy.
+- The following image is simply an example where a player can attack an opponent (in this case attacking themselves)
 ![](https://github.com/AdityaHarvi/Dungeon-Master/blob/main/wikiImages/combatImages/attack.png)
 #### `!bleed <#>`
 - Regenerate `#` mana at the cost of `2 * #` health.
@@ -28,4 +29,5 @@
   - Auto reduces the mana from your character
 - There are 3 types of spells, `Attack`, `Healing`, and `Misc`.\
   `Misc` spells do not need the `target name` field when casting a spell.
+- The following is an image of a player casting a spell on themselves.
 ![](https://github.com/AdityaHarvi/Dungeon-Master/blob/main/wikiImages/combatImages/castSpell.png)

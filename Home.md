@@ -33,6 +33,6 @@ Welcome to the Dungeon-Master wiki!
 # Command List
 - [Information Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Information-Command-List)
 - [Combat Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Combat-Command-List)
-- [Inventory Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Information-Command-List)
+- [Inventory Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Inventory-Command-List)
 - [Game Status Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Game-Status-Command-List)
-- Admin Commands
+- [Admin Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Admin-Command-List)

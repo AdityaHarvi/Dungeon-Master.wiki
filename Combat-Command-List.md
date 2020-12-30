@@ -2,7 +2,7 @@
 - Rolls a requested size dice.\
   The `#` value can be ignored in which case the bot will roll a `D20`.
 - The `#` must be a positive number.
-- Example inputs:
+- Valid example inputs:
   - `!roll`
   - `!roll 10`
 #### `!attack <name>`

@@ -31,3 +31,7 @@
 - The following image shows the result after running the `!add-note` command.
 
 ![](https://github.com/AdityaHarvi/Dungeon-Master/blob/main/wikiImages/inventoryImages/journal.png)
+#### `!pay <player name> <$>`
+- Pay a player a requested amount of money.
+
+![](https://github.com/AdityaHarvi/Dungeon-Master/blob/main/wikiImages/inventoryImages/pay.png)

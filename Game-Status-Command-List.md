@@ -6,7 +6,7 @@
     - `test_campaign` category
     - `test_host_chanel` text channel
     - `test_player_channel` player channel
-    - Permissions will be set to be private allowing only the players and host to view the information.
+    - Permissions will be set to be private allowing only the players and host to view the information.\
 ![](https://github.com/AdityaHarvi/Dungeon-Master/blob/main/wikiImages/gameImages/createGame.png)
 #### `!pause <campaign name>`
 - Pauses the game preventing any players from typing into the channels.
@@ -14,5 +14,5 @@
 #### `!play <campaign name>`
 - Sets the campaign to be the currently active game. This command can only be used if there is no other active game.
 #### `!end <campaign name>`
-- Creates a UI allowing the host to either fully delete the game (all channels + database information will be wiped), or they can archive the game (channels + database information will be preserved).
+- Creates a UI allowing the host to either fully delete the game (all channels + database information will be wiped), or they can archive the game (channels + database information will be preserved).\
 ![](https://github.com/AdityaHarvi/Dungeon-Master/blob/main/wikiImages/gameImages/endGame.png)

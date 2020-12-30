@@ -4,7 +4,7 @@
 - The `#` must be a positive number.
 - Valid example inputs:
   - `!roll`
-  - `!roll 10`
+  - `!roll 10`\
 ![](https://github.com/AdityaHarvi/Dungeon-Master/blob/main/wikiImages/combatImages/rollDice.png)
 #### `!attack <name>`
 - Performs 2 dice rolls.

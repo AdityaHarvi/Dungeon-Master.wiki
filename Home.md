@@ -1,6 +1,7 @@
 Welcome to the Dungeon-Master wiki!
 # Classes
 - All classes start off with 5 strength and 10 armor.
+- Registered players will be allowed to pick a class upon the creation of the game.
 ### Class Bonuses
 - 🛡️ Juggernaut
   - +3 Armor Rating

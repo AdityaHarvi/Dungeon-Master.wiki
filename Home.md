@@ -31,7 +31,7 @@ Welcome to the Dungeon-Master wiki!
 - If this item is sold in a shop, then the :rock: emoji will appear beside it. 
 # Command List
 - Information Commands
-- Combat Commands
-- Inventory Commands
-- Game Status Commands
+- [Combat Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Combat-Command-List)
+- [Inventory Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Information-Command-List)
+- [Game Status Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Game-Status-Command-List)
 - Admin Commands

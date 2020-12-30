@@ -1,4 +1,14 @@
 Welcome to the Dungeon-Master wiki!
+# Combat
+### Melee:
+- Melee combat is done through the use of the `!attack <name>`
+  - This command rolls two dice:
+    - Roll 1: D20 + player strength rating. If this sum is greater than the enemy's armor rating, then the next stage of the attack will be done.
+    - Roll 2: rolls the dice value of the weapon. If the weapon used a D5, then the outcome from rolling that dice will be how much damage you do to the enemy.
+### Magic:
+- Casting a spell is done through the `!cast -<spell name> -<target name: optional>`
+  - This command will launch a spell at the enemy (if applicable) and deducts the appropriate amount of mana from the player.
+    - If the spell does 10 damage and the enemy has an armor rating of 5, then a total of 5 damage will be done.
 # Classes
 - All classes start off with 5 strength and 10 armor.
 - Registered players will be allowed to pick a class upon the creation of the game.

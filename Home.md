@@ -31,7 +31,7 @@ Welcome to the Dungeon-Master wiki!
 - These items cannot be consumed nor equiped. They can serve no purpose or they can be a required item as part of the story you have created.
 - If this item type is sold in a shop, then the :rock: emoji will appear beside it. 
 # Command List
-- Information Commands
+- [Information Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Information-Command-List)
 - [Combat Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Combat-Command-List)
 - [Inventory Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Information-Command-List)
 - [Game Status Commands](https://github.com/AdityaHarvi/Dungeon-Master/wiki/Game-Status-Command-List)

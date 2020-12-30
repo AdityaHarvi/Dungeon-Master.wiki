@@ -35,3 +35,5 @@
 - The following is an image of a player casting a spell on themselves.
 
 ![](https://github.com/AdityaHarvi/Dungeon-Master/blob/main/wikiImages/combatImages/castSpell.png)
+#### `!coin`
+- Flip a coin!

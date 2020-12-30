@@ -7,4 +7,21 @@
   - `!roll 10`
 #### `!attack <name>`
 - Performs 2 dice rolls.
-  - Test
+  - The first roll uses a D20 and combines it with your player strength value.\
+    This value is used to determine if you can overcome your opponents armor rating.
+  - The second roll (only used if you overcome the armor rating of the enemy) uses the dice roll from your weapon. This is the damage that you deal to the enemy.
+#### `!bleed <#>`
+- Regenerate `#` mana at the cost of `2 * #` health.
+  - Example: Regenerating 5 mana will cost 10 health. So you will need at least 11 health in order to survive the bleed command.
+- If you choose to "bleed" for more mana than you need, the bot will correct your amount and deduce the proper amount of health.
+#### `!use <item name>`
+- If you have the item in your inventory, your character will consume it and gain its properties.
+- Characters will not be able to go beyond your maximum amount of health / mana.
+- Example command:
+  - `!use potion`.\
+    If the potion had the property of `+5 Health`, then your character will gain that.
+#### `!cast -<spell name> -<target name: optional>`
+- Cast a learnt spell on the target (if applicable)
+  - Auto reduces the mana from your character
+- There are 3 types of spells, `Attack`, `Healing`, and `Misc`.\
+  `Misc` spells do not need the `target name` when casting a spell.

@@ -1,12 +1,12 @@
 Welcome to the Dungeon-Master wiki!
 # Types of Items
-## Equipable Items
+### Equipable Items
 - These items can be equiped by the player in either the `weapon` or `clothing` slots. Each item gives the player a different set of stat boosts (these are determined by the host who created them)
 - When using the `!info` command, you can see what you have currently equiped by looking by the 🔪 & 🥼 emojis.
-## Consumable Items
+### Consumable Items
 - These items can be consumed by the player. Once consumed, the stat boost(s) will be applied to the player.
 - If this item is sold in a shop, then the 🍞 icon will appear beside it.
-## Misc Items
+### Misc Items
 - These items cannot be consumed nor equiped. They can serve no purpose or they can be a required item as part of the story you have created.
 - If this item is sold in a shop, then the :rock: emoji will appear beside it. 
 # Command List
